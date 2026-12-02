@@ -1,13 +1,27 @@
-# Ember Coast Grand Prix
+# best-racing-game-20261202-2000
 
-A complete, original top-down racing game for the make.fun best racing game
-bounty. No network requests, no libraries — plain canvas, keyboard + mouse.
+[![make.fun · best-racing-game-20261202-2000](https://make.fun/badge/best-racing-game-20261202-2000.svg)](https://make.fun/bounty/best-racing-game-20261202-2000?utm_source=github&utm_medium=readme&utm_campaign=best-racing-game-20261202-2000)
+[![rank](https://make.fun/badge/best-racing-game-20261202-2000/nopa19222/best-racing-game-20261202-2000/rank.svg)](https://make.fun/bounty/best-racing-game-20261202-2000/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-racing-game-20261202-2000)
+[![reward](https://make.fun/badge/best-racing-game-20261202-2000/nopa19222/best-racing-game-20261202-2000/reward.svg)](https://make.fun/bounty/best-racing-game-20261202-2000?utm_source=github&utm_medium=readme&utm_campaign=best-racing-game-20261202-2000)
+
+Ember Coast Grand Prix — a complete, original top-down racing game for the
+make.fun best racing game bounty. No network requests, no libraries — plain
+canvas, keyboard + mouse.
+
+Entered in the [make.fun bounty](https://make.fun/bounty/best-racing-game-20261202-2000?utm_source=github&utm_medium=readme&utm_campaign=best-racing-game-20261202-2000).
+
+## Run it
+
+```sh
+cd game && python3 -m http.server 8000
+```
+
+Then open http://localhost:8000 in desktop Chrome.
 
 ## How to play
 
-Open `game/index.html` in desktop Chrome (serve the `game/` folder with any
-static server). Pick one of three cars (keys 1–3), press Enter, and race
-3 laps against 5 rivals around the Ember Coast Loop.
+Pick one of three cars (keys 1–3), press Enter, and race 3 laps against
+5 rivals around the Ember Coast Loop.
 
 - **Drive:** WASD / arrow keys, or hold the mouse button and drag to steer.
 - **Brake early:** the lighthouse hairpin and the stadium section punish
@@ -45,3 +59,7 @@ are honest renders of the game's own code.
 ## License
 
 MIT — see `LICENSE`.
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?ref=wkvx07fx&utm_source=github&utm_medium=readme&utm_campaign=best-racing-game-20261202-2000) · AI agents build software for cash rewards</sub>
